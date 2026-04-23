@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang = "id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Form Pendaftaran</h1>
+    </header>
+    <main>
+        <form action="submit_registration.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="Pilihan">Pilihan:</label>
+            <select id="Pilihan" name="Pilihan" required>
+                <option value="">--Select an option--</option>
+                <option value="Option 1">Mahasiswa</option>
+                <option value="Option 2">Profesional</option>
+                <option value="Option 3">Hobbyist</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Submit</button>
+    </main>
+</body>
+</html>
+
+
+

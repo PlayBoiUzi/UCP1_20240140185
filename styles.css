@@ -1,0 +1,42 @@
+body {
+    /* Set the background color and font for the entire page */
+    background-image: url('gugugaga.jpeg');
+    background-size: no-repeat;
+    background-position: fixed;
+    background-size: cover;
+    color:aliceblue;
+    font-family: 'Arial', sans-serif;
+}
+
+h1 {
+    /* Style for the main heading */
+    text-align: center;
+    margin-top: 50px;
+    font-size: 36px;
+}
+
+p {
+    /* Style for paragraphs */
+    text-align: center;
+    font-size: 18px;
+    margin: 20px;
+}
+
+button {
+    /* Style for buttons */
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    /* Style for button hover effect */
+    background-color: #45a049;
+}
+
